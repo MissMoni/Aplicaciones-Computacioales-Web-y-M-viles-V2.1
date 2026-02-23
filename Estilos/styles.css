@@ -1,0 +1,29 @@
+div {
+    border: solid;
+}
+
+h1{
+    color: blue;
+}
+
+.menu{
+    background-color: goldenrod;
+    color: aqua;
+    font-size: medium;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.cabecera{
+    background-color: cadetblue;
+    display: flex;
+    justify-content: space-between;
+}
+
+#contenido {
+    background-color: aquamarine;
+}
+
+.pie_pagina{
+    background-color: rgb(79, 78, 78);
+}
